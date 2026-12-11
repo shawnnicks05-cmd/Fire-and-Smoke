@@ -1,0 +1,7 @@
+{
+  "server": "http://192.0.2.10:8080",
+  "videos": {
+    "fire_01": "recordings/tuning/fire_01.mp4",
+    "smoke_01": "recordings/test/smoke_01.mp4"
+  }
+}
